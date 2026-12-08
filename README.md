@@ -1,6 +1,6 @@
 # ddd-microservices (loja_01)
 
-[![CI](https://github.com/loja01/ddd-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/loja01/ddd-microservices/actions/workflows/ci.yml)
+[![CI](https://github.com/MarianaDuartePenha/ddd-microservices/actions/workflows/ci.yml/badge.svg)](https://github.com/MarianaDuartePenha/ddd-microservices/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -113,4 +113,4 @@ Resumo: validação Pydantic (`extra="forbid"`), ACL com whitelist, sem segredos
 - Contexts integrate through domain events (`OrderPlaced` -> charge capture -> `PaymentCaptured` -> order confirmation) via an EventBus port (in-memory adapter; Kafka documented for production).
 - Anti-Corruption Layers translate external payloads with field whitelisting to prevent cross-context/customer data leakage.
 - Two independent FastAPI apps, strict Pydantic validation, no secrets/PII in code.
-- Local proof: 25 tests passing, 92% coverage (`pytest --cov`), plus ruff/mypy and security checks in CI.
+- Local proof: 65 tests passing, 96.05% coverage (`pytest --cov`), plus ruff/mypy and security checks in CI.
