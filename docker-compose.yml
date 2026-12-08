@@ -1,0 +1,25 @@
+services:
+  orders:
+    build: .
+    command: ["python", "-m", "uvicorn", "ddd_microservices.orders.interfaces.api:app", "--host", "0.0.0.0", "--port", "8001"]
+    ports:
+      - "8001:8001"
+    environment:
+      APP_ENV: local
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+
+  payments:
+    build: .
+    command: ["python", "-m", "uvicorn", "ddd_microservices.payments.interfaces.api:app", "--host", "0.0.0.0", "--port", "8002"]
+    ports:
+      - "8002:8002"
+    environment:
+      APP_ENV: local
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+
+# Observação: neste compose os serviços sobem isolados com bus in-memory.
+# A integração por eventos em produção usa Kafka (ver docs/ARCHITECTURE.md).

@@ -1,0 +1,1 @@
+"""Bounded context: pedidos (orders)."""
