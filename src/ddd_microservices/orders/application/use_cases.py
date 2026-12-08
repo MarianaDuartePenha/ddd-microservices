@@ -1,4 +1,5 @@
 """Casos de uso: criar pedido e confirmar pedido a partir de pagamento."""
+
 from __future__ import annotations
 
 from ddd_microservices.orders.application.commands import ConfirmOrderCommand, PlaceOrderCommand

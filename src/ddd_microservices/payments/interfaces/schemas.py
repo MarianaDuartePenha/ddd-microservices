@@ -1,4 +1,5 @@
 """Schemas Pydantic da borda HTTP (payments)."""
+
 from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field

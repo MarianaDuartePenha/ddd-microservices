@@ -1,4 +1,5 @@
 """App FastAPI do contexto de pedidos."""
+
 from __future__ import annotations
 
 from fastapi import FastAPI, HTTPException

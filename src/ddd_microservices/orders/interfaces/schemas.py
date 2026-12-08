@@ -1,4 +1,5 @@
 """Schemas Pydantic da borda HTTP (orders)."""
+
 from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field

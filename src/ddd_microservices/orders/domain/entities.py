@@ -2,6 +2,7 @@
 
 Este módulo NÃO importa nada do contexto de payments.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field

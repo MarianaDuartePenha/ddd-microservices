@@ -1,4 +1,5 @@
 """Definições de eventos do contexto de pedidos."""
+
 from __future__ import annotations
 
 from ddd_microservices.orders.domain.entities import Order

@@ -1,4 +1,5 @@
 """Casos de uso: criar cobrança e capturar pagamento."""
+
 from __future__ import annotations
 
 from ddd_microservices.payments.application.commands import (

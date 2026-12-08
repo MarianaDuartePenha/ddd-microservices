@@ -3,6 +3,7 @@
 Este módulo é a ÚNICA fronteira que conhece o formato de eventos de payments.
 Ele NÃO importa o domínio de payments.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass

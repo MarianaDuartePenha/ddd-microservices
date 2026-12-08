@@ -5,6 +5,7 @@ payments aceitava campos extras e propagava customer_id externo sem validar
 vínculo com o pedido. O teste abaixo garante que a ACL só extrai o mínimo
 necessário e que o fluxo não mistura dados de outro cliente.
 """
+
 from __future__ import annotations
 
 from ddd_microservices.bootstrap import build_system

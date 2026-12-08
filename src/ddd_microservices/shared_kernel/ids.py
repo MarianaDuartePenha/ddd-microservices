@@ -2,6 +2,7 @@
 
 IDs são strings opacas validadas na borda; o domínio não depende de banco.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass

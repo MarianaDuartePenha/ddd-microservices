@@ -4,6 +4,7 @@ Em produção, cada contexto rodaria em processo próprio com um adaptador Kafka
 implementando a porta EventBus. Aqui usamos InMemoryEventBus para demonstrar
 o fluxo ponta a ponta.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass

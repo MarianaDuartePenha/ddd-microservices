@@ -1,4 +1,5 @@
 """Portas do contexto de pagamentos."""
+
 from __future__ import annotations
 
 from typing import Protocol

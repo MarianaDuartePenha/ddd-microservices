@@ -2,6 +2,7 @@
 
 Usa ACL para traduzir eventos de payments antes de chamar o caso de uso.
 """
+
 from __future__ import annotations
 
 from ddd_microservices.orders.application.acl import (

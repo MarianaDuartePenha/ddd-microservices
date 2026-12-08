@@ -1,4 +1,5 @@
 """Comandos do contexto de pagamentos."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

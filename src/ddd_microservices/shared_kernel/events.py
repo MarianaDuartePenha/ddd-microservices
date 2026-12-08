@@ -3,6 +3,7 @@
 O barramento transporta eventos genéricos (payload dict). Cada contexto
 traduz payloads externos via ACL, evitando acoplamento de domínio.
 """
+
 from __future__ import annotations
 
 from dataclasses import dataclass, field

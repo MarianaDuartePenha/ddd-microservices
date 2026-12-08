@@ -3,6 +3,7 @@
 O domínio de orders não deve importar payments (e vice-versa) em nível de código.
 A integração acontece apenas por eventos/ACL.
 """
+
 from __future__ import annotations
 
 import ast

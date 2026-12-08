@@ -2,6 +2,7 @@
 
 Em produção, substituir por adaptador Kafka (ver docs/ARCHITECTURE.md).
 """
+
 from __future__ import annotations
 
 from collections import defaultdict

@@ -1,4 +1,5 @@
 """Value object Money: valor monetário inteiro (centavos) para evitar float."""
+
 from __future__ import annotations
 
 from dataclasses import dataclass

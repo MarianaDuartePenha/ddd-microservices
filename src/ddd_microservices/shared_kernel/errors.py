@@ -1,4 +1,5 @@
 """Erros base compartilhados (sem detalhes de infraestrutura)."""
+
 from __future__ import annotations
 
 

@@ -1,4 +1,5 @@
 """Eventos do contexto de pagamentos."""
+
 from __future__ import annotations
 
 from ddd_microservices.payments.domain.entities import Payment

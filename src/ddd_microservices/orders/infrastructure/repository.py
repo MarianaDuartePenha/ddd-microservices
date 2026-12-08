@@ -1,4 +1,5 @@
 """Repositório in-memory de pedidos."""
+
 from __future__ import annotations
 
 from ddd_microservices.orders.domain.entities import Order

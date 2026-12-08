@@ -2,6 +2,7 @@
 
 Não importa o domínio de orders. Apenas conhece o CONTRATO do evento.
 """
+
 from __future__ import annotations
 
 from ddd_microservices.payments.application.commands import CreateChargeCommand
