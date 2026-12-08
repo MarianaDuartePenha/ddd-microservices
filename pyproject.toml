@@ -61,7 +61,3 @@ strict = true
 warn_unused_configs = true
 mypy_path = "src"
 packages = ["ddd_microservices"]
-
-[[tool.mypy.overrides]]
-module = ["uvicorn.*"]
-ignore_missing_imports = true

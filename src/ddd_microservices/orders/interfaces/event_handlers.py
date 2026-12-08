@@ -9,7 +9,7 @@ from ddd_microservices.orders.application.acl import (
     translate_payment_captured,
 )
 from ddd_microservices.orders.application.use_cases import ConfirmOrderUseCase
-from ddd_microservices.shared_kernel.events import DomainEvent
+from ddd_microservices.shared_kernel.events import DomainEvent, EventBus
 
 
 class PaymentCapturedHandler:
@@ -21,6 +21,5 @@ class PaymentCapturedHandler:
         self._use_case.execute(cmd)
 
 
-def subscribe(bus: object, use_case: ConfirmOrderUseCase) -> None:
-    subscribe_fn = bus.subscribe
-    subscribe_fn(PAYMENT_CAPTURED_EVENT, PaymentCapturedHandler(use_case))
+def subscribe(bus: EventBus, use_case: ConfirmOrderUseCase) -> None:
+    bus.subscribe(PAYMENT_CAPTURED_EVENT, PaymentCapturedHandler(use_case))
